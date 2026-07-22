@@ -1,0 +1,43 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ======================
+# Virtual environments
+# ======================
+.venv/
+venv/
+env/
+
+# ======================
+# Runtime data
+# ======================
+*.jsonl
+*.json
+last_search_results.json
+sent_messages.jsonl
+outreach_*.json
+
+# ======================
+# Secrets
+# ======================
+.env
+airbnb_tokens.json
+
+# ======================
+# Debug / logs
+# ======================
+debug/
+*.log
+logs/
+
+# ======================
+# OS / IDE
+# ======================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
