@@ -1,4 +1,4 @@
-# Airbnb Villa Outreach
+# Airbnb Outreach
 
 Pipeline для автоматического поиска вилл на Airbnb, фильтрации по рейтингу/цене/наличию бассейна, проверки доступности дат через Airbnb Calendar API, генерации персонализированных сообщений хостам через LLM (Ollama Cloud / OpenAI-compatible) и отправки этих сообщений через Airbnb GraphQL API. Отчёты приходят в Telegram.
 
